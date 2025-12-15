@@ -16,6 +16,8 @@
 
 Go to https://resty.dev and refer to godoc.
 
+* **Error Handling:** A dedicated guide on [how to handle errors](https://resty.dev/docs/error-handling/) effectively.
+
 ## Minimum Go Version
 
 Use `go1.21` and above.
